@@ -1,1 +1,15 @@
-/* Add CSS Styling */
+.odd {
+    background-color: rgb(255, 134, 134);
+    font-family: Verdana,"DejaVu Sans", sans-serif;
+}
+#two{
+    color: rgb(22, 22, 229);
+    font-size: 36px;
+}
+.font-change{
+    font-size: 24px;
+}
+#four{
+    background-color: rgb(92, 241, 92);
+    font-weight: bold;
+}
